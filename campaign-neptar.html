@@ -1,79 +1,99 @@
 <!DOCTYPE html>
-
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
-<meta content="Trenova Agency – influencer marketing for brands in Saudi Arabia. Trenova, Lead the Trend. 100+ brands, 5,000+ creators, 150M+ views." name="description"/>
-<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<meta content="Trenova Agency" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Trenova Agency — Influencer Marketing for Saudi Arabia" property="og:title"/>
-<meta content="We find the right creators and launch campaigns that move numbers for brands in Saudi Arabia. 100+ brands, 5,000+ creators, 150M+ views." property="og:description"/>
-<meta content="https://trenovaagency.github.io/trenova-site/assets/og.png" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<title>Neptar · Trenova Agency</title>
-<meta content="cover" name="claude:viewport-fit-sides"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="assets/fonts.css" rel="stylesheet"/>
-<link href="assets/site.css" rel="stylesheet"/></head>
-<body data-campaign="c-neptar" data-label="Neptar" data-page="campaign">
-<canvas aria-hidden="true" id="embers"></canvas>
-<div aria-hidden="true" class="vig"></div>
-<div aria-hidden="true" class="progress" id="prog"></div>
-<div aria-hidden="true" class="cur" id="cur"></div>
-<div aria-hidden="true" class="dot" id="dot"></div>
-<div aria-hidden="true" class="curtain" id="curtain"><i></i><i></i><i></i><i></i><i></i></div>
-<div aria-label="Video player" class="lb" hidden="" id="lb" role="dialog"><video controls="" id="lbv" playsinline=""></video><button aria-label="Close video" class="ibtn x2" id="lbx" type="button"><svg viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button><button aria-label="Previous video" class="ibtn nav2 l" id="lbp" type="button"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button><button aria-label="Next video" class="ibtn nav2 r" id="lbn" type="button"><svg viewbox="0 0 24 24"><path d="M9 6l6 6-6 6"></path></svg></button></div>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEPTAR · حملة · ترينوفا</title>
+<meta name="description" content="معاينة للصفحة الرئيسية لمنصة ترينوفا بأسلوب Floema — غير منشورة.">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="campaign">
 <header class="nav">
-<div class="wrap">
-<a class="logo" href="index.html"><span class="mk"><svg aria-hidden="true" height="26" viewbox="0 0 48 48" width="26"><path d="M24 4 42 14v20L24 44 6 34V14z" fill="none" stroke="#A78BFA" stroke-width="2.6"></path><path d="M24 9 37 16.5v15L24 39 11 31.5v-15z" fill="none" opacity=".75" stroke="#7C3AED" stroke-width="1.4"></path><path d="M14.5 16.5h19v5.4h-6.8V35.5h-5.4V21.9h-6.8z" fill="#C4B5FD"></path><ellipse cx="24" cy="24" fill="none" opacity=".85" rx="21" ry="8" stroke="#8B5CF6" stroke-width="1.2" transform="rotate(-24 24 24)"></ellipse><circle cx="42" cy="15" fill="#E879F9" r="2.3"></circle></svg></span><b data-ar="ترينوفا">TRENOVA</b></a>
-<nav aria-label="Pages" class="menu-inline">
-<a data-ar="الرئيسية" href="index.html">Home</a>
-<a data-ar="عنّا" href="about.html">About</a>
-<a data-ar="حملاتنا" href="results.html">Our Campaigns</a>
-<a data-ar="تواصل" href="contact.html">Contact</a>
-</nav>
-<div class="tools">
-<a class="navcta" data-ar="ابدأ مشروعك" href="start-project.html">Start a project</a>
-<button aria-label="Switch language: English / العربية" class="lsw" id="lang" type="button"><span data-l="en">EN</span><span data-l="ar">ع</span></button>
-<button aria-label="Switch light or dark" class="ibtn" id="mode" type="button">
-<svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path></svg>
-</button>
-<button aria-expanded="false" aria-label="Open menu" class="ibtn" id="burger" type="button">
-<svg viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"></path></svg>
-</button>
-</div>
-</div>
+  <a class="brand" href="index.html" aria-label="ترينوفا">
+    <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" shape-rendering="geometricPrecision">
+      <rect class="mk-frame" x="2" y="2" width="60" height="60" rx="15" fill="none" stroke-width="2"/>
+      <path class="mk-hex" d="M32 8 54 21v22L32 56 10 43V21z" fill="none" stroke-width="4"/>
+      <path class="mk-t" d="M21 21h22v7h-7.6v18.6h-6.8V28H21z"/>
+    </svg>
+    <span class="brand__word">TRENOVA</span>
+  </a>
+  <nav class="nav__links" aria-label="التنقل">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">عنّا</a>
+    <a href="campaigns.html" aria-current="page">حملاتنا</a>
+    <a href="services.html">خدماتنا</a>
+    <a href="contact.html">تواصل</a>
+    <a class="nav__cta" href="https://wa.me/966511460554?text=%D9%87%D9%84%D8%A7%20%D8%AA%D8%B1%D9%8A%D9%86%D9%88%D9%81%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B3%D8%B1%D8%B2%20%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9.%20%D9%88%D8%B4%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%88%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%D8%9F">كلّمنا على واتساب <span class="arw">←</span></a>
+    <button class="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+  </nav>
 </header>
-<div aria-hidden="true" class="overlay" id="overlay">
-<button aria-label="Close menu" class="ibtn x" id="close" type="button"><svg viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
-<nav>
-<a data-ar="&lt;span&gt;01&lt;/span&gt;الرئيسية" href="index.html"><span>01</span>Home</a>
-<a data-ar="&lt;span&gt;02&lt;/span&gt;عننا" href="about.html"><span>02</span>About</a>
-<a data-ar="&lt;span&gt;03&lt;/span&gt;حملاتنا" href="results.html"><span>03</span>Our Campaigns</a>
-<a data-ar="&lt;span&gt;04&lt;/span&gt;تواصل" href="contact.html"><span>04</span>Contact</a>
-<a data-ar="&lt;span&gt;05&lt;/span&gt;ابدأ مشروعك" href="start-project.html"><span>05</span>Start a project</a>
-</nav>
+<div class="menu" id="menu" hidden>
+  <nav>
+    <a href="about.html">عنّا</a>
+    <a href="campaigns.html">حملاتنا</a>
+    <a href="services.html">خدماتنا</a>
+    <a href="process.html">طريقة شغلنا</a>
+    <a href="faq.html">الأسئلة</a>
+    <a href="contact.html">تواصل</a>
+    <a href="start-project.html">ابدأ مشروعك</a>
+  </nav>
+  <span class="lbl lbl--ar">ترينوفا · السعودية</span>
 </div>
-<main id="app"><div class="view" data-view="campaign">
-<div class="wrap" id="camp"></div>
-</div></main>
-<section class="band" id="cta-band">
-<div class="wrap">
-<h2 data-ar="خلّنا نبدأ">LET'S WORK TOGETHER</h2>
-<p data-ar="ترينوفا تنفّذ حملات إنفلونسر ماركتنج لبراندات ووكالات في السعودية. رسالة وحدة تكفي عشان نبدأ.">Trenova runs influencer campaigns for brands and agencies in Saudi Arabia. One message is enough to start.</p>
-<div class="cta" style="justify-content:center;margin-top:.4rem"><a class="btn mag" data-ar='تواصل عبر واتساب &lt;span class="arr"&gt;→&lt;/span&gt;' href="https://wa.me/966511460554" rel="noopener" target="_blank">Chat on WhatsApp <span class="arr">→</span></a><a class="btn mag ghostw" data-ar="طرق تواصل ثانية" href="contact.html">Other ways to reach us</a></div>
-</div>
-</section>
-<footer>
-<div class="wrap">
-<div><h4 data-ar="منصة ترينوفا">TRENOVA AGENCY</h4><p data-ar="وكالة إنفلونسر ماركتنج للبراندات في السعودية. Trenova, Lead the Trend.">Influencer marketing agency for brands in Saudi Arabia. Trenova, Lead the Trend.</p></div>
-<div><h4 data-ar="الصفحات">PAGES</h4><ul><li><a data-ar="عنّا" href="about.html">About</a></li><li><a data-ar="حملاتنا" href="results.html">Our Campaigns</a></li><li><a data-ar="تواصل" href="contact.html">Contact</a></li><li><a data-ar="ابدأ مشروعك" href="start-project.html">Start a project</a></li><li><a data-ar="ترشيحات المؤثرين" href="showcase.html">Influencer picks</a></li><li><a data-ar="لوحة المؤثرين" href="dashboard.html">Dashboard</a></li></ul></div>
-<div><h4 data-ar="تواصل">CONTACT</h4><ul><li><a data-ar="واتساب &lt;bdi&gt;+966 51 146 0554&lt;/bdi&gt; ↗" href="https://wa.me/966511460554" rel="noopener" target="_blank">WhatsApp +966 51 146 0554 ↗</a></li><li><a href="https://www.instagram.com/trenova_agency" rel="noopener" target="_blank">Instagram ↗</a></li><li><a data-ar="تيك توك ↗" href="https://www.tiktok.com/@trenova_agency" rel="noopener" target="_blank">TikTok ↗</a></li><li><a href="mailto:trenovaagency@gmail.com">trenovaagency@gmail.com</a></li></ul></div>
-<div class="base"><span data-ar="© 2026 منصة ترينوفا">© 2026 Trenova Agency</span><span data-ar="إنفلونسر ماركتنج">Influencer Marketing</span></div>
-</div>
+<main id="top">
+<section class="phero"><div class="wrap">
+<span class="kicker rv"><i class="dot"></i>حملة · عسل طبيعي</span>
+<h1 class="phero__h rv" style="--i:1">NEPTAR</h1>
+<p class="phero__ar rv" style="--i:1">نيبتار</p>
+<p class="phero__l rv" style="--i:2">حملة NEPTAR — عسل طبيعي · 2025.</p>
+<ul class="phero__list rv" style="--i:3"><li>المنصات: تيك توك</li><li>عدد الكريتورز: 1</li><li>إجمالي المشاهدات: 4.2K</li></ul>
+<div class="phero__cta rv" style="--i:4"><a class="cta-link" href="https://wa.me/966511460554?text=%D9%87%D9%84%D8%A7%20%D8%AA%D8%B1%D9%8A%D9%86%D9%88%D9%81%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B3%D8%B1%D8%B2%20%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9.%20%D9%88%D8%B4%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%88%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%D8%9F"><span>كلّمنا على واتساب</span><i class="arw">←</i></a><a class="cta-link" href="start-project.html"><span>أرسل بريف المشروع</span><i class="arw">←</i></a></div>
+</div></section><div class="wrap lead"><figure class="lead__fig lead__fig--mark rv"><div class="brandmark"><span class="brandmark__k">براند</span><img src="assets/image-010.webp" alt="NEPTAR" loading="lazy"><b class="brandmark__n">NEPTAR</b></div></figure></div><section class="sec "><div class="wrap"><div class="sec-head"><span class="kicker rv"><i class="dot"></i>الأرقام</span><h2 class="display rv" style="--i:1">النتيجة.</h2></div><div class="kpis kpis--6"><div class="kpi"><b class="kpi__v">4.2K</b><span class="kpi__l">مشاهدة</span></div><div class="kpi"><b class="kpi__v">1</b><span class="kpi__l">تغطية</span></div><div class="kpi"><b class="kpi__v">1</b><span class="kpi__l">كريتور</span></div><div class="kpi"><b class="kpi__v">154</b><span class="kpi__l">تفاعل</span></div><div class="kpi"><b class="kpi__v">3.64%</b><span class="kpi__l">نسبة التفاعل</span></div><div class="kpi"><b class="kpi__v">4.2K</b><span class="kpi__l">متوسط المشاهدات</span></div></div></div></section><section class="sec "><div class="wrap"><span class="kicker rv"><i class="dot"></i>التفاصيل</span><div class="panels"><section class="panel rv"><span class="kicker"><i class="dot"></i>الوصول</span><h3 class="panel__h">المشاهدات حسب المنصة</h3><div class="hb"><div class="hb__r"><div class="hb__top"><span class="hb__l">تيك توك</span><span class="hb__v">4.2K <small>· 1 بوست</small></span></div><span class="hb__t"><i style="--w:100.0%;--dl:0.0s"></i></span></div></div><p class="hb__total">الإجمالي: 4.2K مشاهدة من 1 تغطية</p></section><section class="panel rv" style="--i:1"><span class="kicker"><i class="dot"></i>التفاعل</span><h3 class="panel__h">جه منين</h3><div class="split"><i style="--w:81.2%"></i><i style="--w:12.3%"></i><i style="--w:6.5%"></i></div><div class="slegend"><span><b>125</b>لايكات</span><span><b>19</b>كومنتات</span><span><b>10</b>شير وحفظ</span></div></section></div></div></section><section class="sec "><div class="wrap"><div class="sec-head"><span class="kicker rv"><i class="dot"></i>أعلى خمس تغطيات</span><h2 class="display rv" style="--i:1">المحتوى اللي <span class="red">صنع الفرق</span>.</h2></div><div class="t5grid"><article class="t5 rv" style="--i:0">
+  <a class="t5__media" href="https://www.tiktok.com/@talal.81/video/7544328530860002578" target="_blank" rel="noopener" aria-label="شوف تغطية @talal.81">
+    <div class="t5__poster"><span class="t5__poster-k">براند</span><img src="assets/image-010.webp" alt="NEPTAR" loading="lazy"><b class="t5__poster-n">NEPTAR</b><span class="t5__poster-plat">تيك توك · @talal.81</span></div>
+    <span class="t5__rank">#1</span>
+    <span class="t5__pill">تيك توك</span>
+    <span class="t5__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  </a>
+  <div class="t5__body">
+    <div class="t5__head"><h4>@talal.81</h4><span class="t5__tag">Macro</span></div>
+    <div class="t5__stats">
+      <div><b>4.2K</b><span>مشاهدات</span></div>
+      <div><b>125</b><span>لايكات</span></div>
+      <div><b>19</b><span>كومنتات</span></div>
+      <div><b>10</b><span>شير</span></div>
+    </div>
+    <span class="t5__er">ER 3.64%</span>
+    <p class="t5__note">أعلى مشاهدات في الحملة.</p>
+    <a class="t5__link" href="https://www.tiktok.com/@talal.81/video/7544328530860002578" target="_blank" rel="noopener">شوف على تيك توك ←</a>
+  </div>
+</article></div><p class="t5__cnote rv">الأرقام من تقرير الحملة. معروض ٥ من 1 تغطية.</p></div></section><nav class="cnav" aria-label="حملات أخرى"><a href="campaign-binrushd.html"><img src="assets/image-002.webp" alt="" loading="lazy" class="cnav__logo"><div><span>التالي ←</span><b>BINRUSHD</b></div></a><a href="campaign-fekrat.html"><img src="assets/image-009.webp" alt="" loading="lazy" class="cnav__logo"><div><span>← السابق</span><b>FEKRAT</b></div></a></nav><section class="sec cta"><div class="wrap cta__grid">
+  <div class="cta__main">
+    <span class="kicker rv"><i class="dot"></i>جاهزون للبدء</span>
+    <h2 class="cta__h display rv" style="--i:1">خلّنا نبدأ.</h2>
+    <p class="lede rv" style="--i:2">ترينوفا تنفّذ حملات إنفلونسر ماركتنج لبراندات ووكالات في السعودية. رسالة وحدة تكفي عشان نبدأ.</p>
+    <a class="cta-link rv" style="--i:3" href="https://wa.me/966511460554?text=%D9%87%D9%84%D8%A7%20%D8%AA%D8%B1%D9%8A%D9%86%D9%88%D9%81%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B3%D8%B1%D8%B2%20%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9.%20%D9%88%D8%B4%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%88%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%D8%9F"><span>كلّمنا على واتساب</span><i class="arw">←</i></a>
+    <a class="cta-link cta-link--soft rv" style="--i:4" href="start-project.html"><span>أو أرسل بريف المشروع</span><i class="arw">←</i></a>
+  </div>
+  <ul class="cta__side rv" style="--i:2">
+    <li><span>واتساب</span><a href="https://wa.me/966511460554?text=%D9%87%D9%84%D8%A7%20%D8%AA%D8%B1%D9%8A%D9%86%D9%88%D9%81%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B3%D8%B1%D8%B2%20%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9.%20%D9%88%D8%B4%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%88%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%D8%9F"><bdi>+966 51 146 0554</bdi> ↗</a></li>
+    <li><span>إيميل</span><a href="mailto:trenovaagency@gmail.com">trenovaagency@gmail.com</a></li>
+    <li><span>إنستقرام</span><a href="https://www.instagram.com/trenova_agency">@trenova_agency ↗</a></li>
+  </ul>
+</div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <span class="brand__word brand__word--big">TRENOVA</span>
+      <p>وكالة إنفلونسر ماركتنج للبراندات في السعودية.<br>Trenova, Lead the Trend.</p>
+    </div>
+    <nav class="foot__col"><h4>الصفحات</h4><a href="about.html">عنّا</a><a href="campaigns.html">حملاتنا</a><a href="services.html">خدماتنا</a><a href="process.html">طريقة شغلنا</a><a href="faq.html">الأسئلة</a><a href="contact.html">تواصل</a><a href="start-project.html">ابدأ مشروعك</a></nav>
+    <div class="foot__col"><h4>تواصل</h4><a href="https://wa.me/966511460554?text=%D9%87%D9%84%D8%A7%20%D8%AA%D8%B1%D9%8A%D9%86%D9%88%D9%81%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B3%D8%B1%D8%B2%20%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9.%20%D9%88%D8%B4%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%88%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%D8%9F">واتساب <bdi>+966 51 146 0554</bdi> ↗</a><a href="https://www.instagram.com/trenova_agency">إنستقرام ↗</a><a href="https://www.tiktok.com/@trenova_agency">تيك توك ↗</a><a href="mailto:trenovaagency@gmail.com">trenovaagency@gmail.com</a></div>
+  </div>
+  <div class="wrap foot__bar"><span>© 2026 منصة ترينوفا</span><!-- build: local preview --></div>
 </footer>
-<a aria-label="Chat on WhatsApp" class="fab" href="https://wa.me/966511460554" rel="noopener" target="_blank"><svg viewbox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg></a>
-<script src="assets/three.min.js"></script><script src="assets/campaigns.js"></script><script src="assets/site.js"></script></body>
+<a class="wabar" href="https://wa.me/966511460554?text=%D9%87%D9%84%D8%A7%20%D8%AA%D8%B1%D9%8A%D9%86%D9%88%D9%81%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B3%D8%B1%D8%B2%20%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9.%20%D9%88%D8%B4%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%88%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%D8%9F"><span>كلّمنا على واتساب</span></a>
+<script src="app.js"></script>
+</body>
 </html>

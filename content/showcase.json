@@ -1,0 +1,17 @@
+[
+{
+"text": "Trenova · Influencer Selection"
+},
+{
+"text": ":root{--bg:#0b0816;--bg2:#120d24;--card:#171132;--line:#2a2150;--tx:#f1ecff;--mut:#9d93c4;--p:#7C3AED;--p2:#A78BFA;--pink:#E879F9}\n:root.light{--bg:#f6f3ff;--bg2:#fff;--card:#fff;--line:#e2dbf7;--tx:#1b1237;--mut:#6b6290}\n*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 system-ui,\"Segoe UI\",Tahoma,Arial,sans-serif;min-height:100vh}\nbutton,input,select{font:inherit;color:inherit}\n.btn{background:linear-gradient(135deg,var(--p),var(--pink));border:0;color:#fff;padding:10px 18px;border-radius:11px;cursor:pointer;font-weight:700;text-decoration:none;display:inline-block}\n.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--tx)}.btn.sm{padding:6px 12px;font-size:13px}\nheader{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--bg2);flex-wrap:wrap}\nheader .lg{font-weight:800;letter-spacing:.1em;color:var(--p2);text-decoration:none;font-size:18px}header .sp{flex:1}\n.hero{text-align:center;padding:36px 16px 10px}.hero h1{margin:0 0 6px;font-size:28px}.hero p{margin:0;color:var(--mut)}\nmain{max-width:1150px;margin:0 auto;padding:16px 20px 60px}\n.bar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.bar>*{flex:1;min-width:150px}\ninput,select{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}\n.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}\n.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}\n.av{position:relative;overflow:hidden;flex:none;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--pink));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#fff}\n.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n.hd{display:flex;gap:12px;align-items:center}.hd b{font-size:17px;display:block}.hd span{color:var(--mut);font-size:13px;direction:ltr;display:inline-block}\n.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{padding:2px 10px;border-radius:99px;font-size:12px;border:1px solid var(--line);color:var(--p2)}\n.st{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.st div{background:var(--bg2);border-radius:10px;padding:8px 4px}.st b{display:block;font-size:17px}.st small{color:var(--mut);font-size:11.5px}\n.note{color:var(--mut);font-size:13px;margin:0}\n.empty{text-align:center;color:var(--mut);padding:50px 10px}\n.cta{margin-top:34px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}.cta h2{margin:0 0 8px}\n.tot{color:var(--mut);margin:0 0 12px;font-size:13px}\n.hide{display:none!important}"
+},
+{
+"text": "TRENOVA"
+},
+{
+"text": "◐"
+},
+{
+"text": "EN"
+}
+]
