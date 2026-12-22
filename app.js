@@ -11,7 +11,7 @@
     if (intro) intro.classList.add('done');
     if (heroH) heroH.classList.add('go');
   };
-  if (FLAT || reduce) { if (intro) intro.remove(); if (heroH) heroH.classList.add('go'); }
+  if (FLAT) { if (intro) intro.remove(); if (heroH) heroH.classList.add('go'); }
   else window.addEventListener('load', () => setTimeout(start, 620), { once: true });
 
   /* ---------- nav ---------- */
@@ -42,7 +42,7 @@
       entries.forEach(e => {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0 });
     items.forEach(el => io.observe(el));
   }
 
@@ -64,7 +64,7 @@
     };
     requestAnimationFrame(step);
   };
-  if (FLAT || reduce || !('IntersectionObserver' in window)) {
+  if (FLAT || !('IntersectionObserver' in window)) {
     counters.forEach(el => { el.textContent = (el.dataset.count % 1 !== 0 ? parseFloat(el.dataset.count).toFixed(1) : Number(el.dataset.count).toLocaleString('en-US')) + (el.dataset.suffix || ''); });
   } else {
     const cio = new IntersectionObserver((entries) => {
