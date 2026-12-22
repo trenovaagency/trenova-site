@@ -1,8 +1,11 @@
 (() => {
   const FLAT = new URLSearchParams(location.search).has('flat');
   const root = document.documentElement;
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* motion runs for everyone; 'flat' is only an explicit opt-out via ?flat */
   if (FLAT) root.classList.add('flat');
+  /* nothing is hidden unless this script is actually running, and a throw puts it all back */
+  root.classList.add('js');
+  addEventListener('error', () => root.classList.remove('js'));
 
   /* ---------- intro ---------- */
   const intro = document.querySelector('.intro');
@@ -33,18 +36,25 @@
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
   }
 
-  /* ---------- reveals ---------- */
-  const items = document.querySelectorAll('.rv, .rv-img');
-  if (FLAT || !('IntersectionObserver' in window)) {
-    items.forEach(el => el.classList.add('in'));
-  } else {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '0px 0px -10% 0px', threshold: 0 });
-    items.forEach(el => io.observe(el));
-  }
+  /* ---------- reveals ----------
+     position-based, not IntersectionObserver: an element that starts clipped or transparent
+     reports a zero intersection ratio and would never be revealed. Anything in or above the
+     viewport is shown, so no section can stay blank. */
+  const pending = Array.prototype.slice.call(document.querySelectorAll('.rv, .rv-img'));
+  const reveal = () => {
+    const h = window.innerHeight;
+    for (let i = pending.length - 1; i >= 0; i--) {
+      const el = pending[i], r = el.getBoundingClientRect();
+      if (r.top < h * 0.94 && r.bottom > -h * 0.6) { el.classList.add('in'); pending.splice(i, 1); }
+    }
+  };
+  let tick = false;
+  const queue = () => { if (!tick) { tick = true; requestAnimationFrame(() => { tick = false; reveal(); }); } };
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+  addEventListener('load', reveal);
+  reveal();
+  setTimeout(reveal, 900);
 
   /* ---------- counters ---------- */
   const counters = document.querySelectorAll('.num[data-count]');
@@ -137,6 +147,18 @@
         if(d&&(d.success===true||d.success==='true')){ say('وصل البريف لفريقنا، بنرجع لك قريب.',true); sub.style.display='none'; }
         else { throw new Error('fail'); } })
       .catch(function(){ clearTimeout(to); sub.disabled=false; say('ما قدرنا نرسل. فضلاً استخدم الواتساب أو الإيميل تحت.',false); });
+  });
+})();
+
+/* hover preview: a gallery video plays on hover (still shows until then) */
+(function(){
+  document.querySelectorAll('.vfig').forEach(function(f){
+    var v=f.querySelector('video'); if(!v) return;
+    var play=function(){ var r=v.play(); if(r&&r.catch) r.catch(function(){}); f.classList.add('is-playing'); };
+    var stop=function(){ v.pause(); f.classList.remove('is-playing'); };
+    f.addEventListener('pointerenter', play);
+    f.addEventListener('pointerleave', stop);
+    f.addEventListener('click', function(){ if(v.paused){ play(); } else { stop(); } });
   });
 })();
 
