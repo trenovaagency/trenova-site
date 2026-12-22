@@ -62,9 +62,9 @@ ol,ul{list-style:none}
 
 /* ================= reveal ================= */
 html.js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease-out),transform 1s var(--ease-out);transition-delay:calc(var(--i,0)*80ms)}
-.rv.in{opacity:1;transform:none}
+.rv.in,html.js .rv.in{opacity:1;transform:none}
 html.js .rv-img{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s var(--ease-out);transition-delay:calc(var(--i,0)*80ms)}
-.rv-img.in{clip-path:inset(0 0 0 0)}
+.rv-img.in,html.js .rv-img.in{clip-path:inset(0 0 0 0)}
 .mask{display:block;overflow:hidden}
 html.js .mask>.l{display:block;transform:translateY(105%);transition:transform 1.25s var(--ease-out)}
 .hero__h.go .mask:nth-child(1)>.l{transition-delay:.12s}
